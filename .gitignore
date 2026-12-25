@@ -1,0 +1,12 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+*.apk
+*.keystore
+*.jks
+
+# Kunci tanda tangan rilis: JANGAN di-commit
+keystore.properties
